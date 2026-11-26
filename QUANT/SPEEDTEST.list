@@ -28,7 +28,7 @@ host,speedsin.phoenixnap.com,proxy
 host,speedtest-sg.cni.net.id,proxy
 host,speedtest-sg.cbn.id,proxy
  
-  # CA Los Angeles
+# CA Los Angeles
 host,ookla-lwe.skyriver.net,proxy
 host,spd1.m5hosting.com,proxy
 host,san.speedtest.sbcglobal.net,proxy

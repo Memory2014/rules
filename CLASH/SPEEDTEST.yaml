@@ -13,6 +13,8 @@ payload:
   - DOMAIN-SUFFIX,speedtest.gslnetworks.com
   - DOMAIN-SUFFIX,fdcservers.net
   - DOMAIN-SUFFIX,verizon.net
+  - DOMAIN-SUFFIX,gslnetworks.com
+  - DOMAIN-SUFFIX,contabo.net
   
   #JP
   - DOMAIN-SUFFIX,mbspeed.net
@@ -21,7 +23,7 @@ payload:
   - DOMAIN-SUFFIX,atcc-gns.net
   - DOMAIN-SUFFIX,coe.ad.jp
   - DOMAIN-SUFFIX,atcc-gns.net
-  - DOMAIN-SUFFIX,st.spacecore.pro
+
   
   #SG Singapore
   - DOMAIN-SUFFIX,m1net.com.sg
@@ -37,7 +39,15 @@ payload:
   - DOMAIN,san.speedtest.sbcglobal.net
   - DOMAIN,ookla-a.equinix-sj.sonic.net
   - DOMAIN,ookla.la.ca.sharktech.net
+  - DOMAIN,sv-ookla.geolinks.com
   
+  - DOMAIN-SUFFIX,5x5tele.com
+  - DOMAIN-SUFFIX,gigabitnow.com
+  - DOMAIN-SUFFIX,geolinks.com
+  - DOMAIN-SUFFIX,lax.gigenet.com
+  - DOMAIN-SUFFIX,fdcservers.net
+  - DOMAIN-SUFFIX,speed.misaka.one
+  - DOMAIN-SUFFIX,dish-wireless.com
   - DOMAIN-SUFFIX,geolinks.com
   - DOMAIN-SUFFIX,gethotwired.com
   - DOMAIN-SUFFIX,speed.misaka.one
@@ -50,9 +60,10 @@ payload:
   - DOMAIN-SUFFIX,windstream.net
   - DOMAIN-SUFFIX,speedtest.frontier.com
   - DOMAIN-SUFFIX,speedtest.cainternet.net
+  speedtest.sbcglobal.net
   
   #HK
   - DOMAIN,hk-hkg12.speed.misaka.one
   - DOMAIN,ookla-speedtest-central.hgconair.hgc.com.hk
-  
+  - DOMAIN-SUFFIX,hk.chinamobile.com
   - DOMAIN,beijing.unicomtest.com

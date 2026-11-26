@@ -1,0 +1,29 @@
+
+
+payload:
+  - DOMAIN-SUFFIX,cf-ipfs.com
+  - DOMAIN-SUFFIX,cloudflare-dns.com
+  - DOMAIN-SUFFIX,cloudflare-ipfs.com
+  - DOMAIN-SUFFIX,cloudflare-quic.com
+  - DOMAIN-SUFFIX,cloudflare.com
+  - DOMAIN-SUFFIX,cloudflare.net
+  - DOMAIN-SUFFIX,cloudflare.tv
+  - DOMAIN-SUFFIX,every1dns.net
+  - DOMAIN-SUFFIX,one.one.one
+  - DOMAIN-SUFFIX,one.one.one.one
+  - DOMAIN-SUFFIX,pacloudflare.com
+  - DOMAIN-SUFFIX,pages.dev
+  - DOMAIN-SUFFIX,trycloudflare.com
+  - DOMAIN-SUFFIX,videodelivery.net
+  - DOMAIN-SUFFIX,warp.plus
+  - DOMAIN-SUFFIX,workers.dev
+  - DOMAIN-KEYWORD,cloudflare
+  
+  - IP-ASN,13335,no-resolve
+  - IP-ASN,14789,no-resolve
+  - IP-ASN,37352,no-resolve
+  - IP-ASN,63377,no-resolve 
+  - IP-ASN,132892,no-resolve
+  - IP-ASN,202623,no-resolve 
+  - IP-ASN,209242,no-resolve 
+  - IP-ASN,395747,no-resolve
