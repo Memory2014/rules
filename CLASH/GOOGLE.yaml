@@ -159,62 +159,62 @@ payload:
   - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN-SUFFIX,antigravity.google
- - DOMAIN,antigravity-unleash.goog
- - DOMAIN-SUFFIX,deepmind.com
-- DOMAIN-SUFFIX,google.dev
-- DOMAIN-SUFFIX,goog
+  - DOMAIN,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,google.dev
+  - DOMAIN-SUFFIX,goog
 
 # 2. 最容易漏走 DIRECT 的 .cn 与安全浏览域（放 CN 规则前！）
-- DOMAIN,safebrowsing.googleapis.com,Auto-Google
-- DOMAIN-SUFFIX,services.googleapis.cn,Auto-Google
-- DOMAIN-SUFFIX,googleapis.cn,Auto-Google
-- DOMAIN-SUFFIX,gstatic.cn,Auto-Google
-- DOMAIN-SUFFIX,google.cn,Auto-Google
-- DOMAIN-SUFFIX,google.com.hk,Auto-Google
+  - DOMAIN,safebrowsing.googleapis.com,
+  - DOMAIN-SUFFIX,services.googleapis.cn
+  - DOMAIN-SUFFIX,googleapis.cn
+  - DOMAIN-SUFFIX,gstatic.cn
+  - DOMAIN-SUFFIX,google.cn
+  - DOMAIN-SUFFIX,google.com.hk
 
 # 3. Google 核心服务 / 账号 / Gmail / 地图 / API
-- DOMAIN-SUFFIX,google.com,Auto-Google
-- DOMAIN-SUFFIX,google,Auto-Google
-- DOMAIN-SUFFIX,googleapis.com,Auto-Google
-- DOMAIN-SUFFIX,gstatic.com,Auto-Google
-- DOMAIN-SUFFIX,googleusercontent.com,Auto-Google
-- DOMAIN-SUFFIX,gmail.com,Auto-Google
-- DOMAIN-SUFFIX,googlemail.com,Auto-Google
-- DOMAIN-SUFFIX,youtube.com,Auto-Google
-- DOMAIN-SUFFIX,youtu.be,Auto-Google
-- DOMAIN-SUFFIX,ytimg.com,Auto-Google
-- DOMAIN-SUFFIX,ggpht.com,Auto-Google
-- DOMAIN-SUFFIX,googlevideo.com,Auto-Google
+  - DOMAIN-SUFFIX,google.com
+  - DOMAIN-SUFFIX,google
+  - DOMAIN-SUFFIX,googleapis.com
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,googleusercontent.com
+  - DOMAIN-SUFFIX,gmail.com
+  - DOMAIN-SUFFIX,googlemail.com
+  - DOMAIN-SUFFIX,youtube.com
+  - DOMAIN-SUFFIX,youtu.be
+  - DOMAIN-SUFFIX,ytimg.com
+  - DOMAIN-SUFFIX,ggpht.com
+  - DOMAIN-SUFFIX,googlevideo.com
 
 # 4. 配套基础设施 / 验证 / 下载 / 统计 / Android / Chrome
-- DOMAIN-SUFFIX,gvt1.com,Auto-Google
-- DOMAIN-SUFFIX,gvt2.com,Auto-Google
-- DOMAIN-SUFFIX,gvt3.com,Auto-Google
-- DOMAIN-SUFFIX,1e100.net,Auto-Google
-- DOMAIN-SUFFIX,g.co,Auto-Google
-- DOMAIN-SUFFIX,goo.gl,Auto-Google
-- DOMAIN-SUFFIX,withgoogle.com,Auto-Google
-- DOMAIN-SUFFIX,recaptcha.net,Auto-Google
-- DOMAIN-SUFFIX,android.com,Auto-Google
-- DOMAIN-SUFFIX,chrome.com,Auto-Google
-- DOMAIN-SUFFIX,chromium.org,Auto-Google
-- DOMAIN-SUFFIX,appspot.com,Auto-Google
-- DOMAIN-SUFFIX,firebaseio.com,Auto-Google
-- DOMAIN-SUFFIX,firebaseapp.com,Auto-Google
-- DOMAIN-SUFFIX,crashlytics.com,Auto-Google
-- DOMAIN-SUFFIX,google-analytics.com,Auto-Google
-- DOMAIN-SUFFIX,googletagmanager.com,Auto-Google
-- DOMAIN-SUFFIX,googletagservices.com,Auto-Google
-- DOMAIN-SUFFIX,googlesyndication.com,Auto-Google
-- DOMAIN-SUFFIX,googleadservices.com,Auto-Google
-- DOMAIN-SUFFIX,doubleclick.net,Auto-Google
-- DOMAIN-SUFFIX,app-measurement.com,Auto-Google
-- DOMAIN-SUFFIX,blogger.com,Auto-Google
-- DOMAIN-SUFFIX,blogspot.com,Auto-Google
-- DOMAIN-SUFFIX,web.dev,Auto-Google
-- DOMAIN-KEYWORD,google,Auto-Google
-- DOMAIN-KEYWORD,gmail,Auto-Google
-
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN-SUFFIX,1e100.net
+  - DOMAIN-SUFFIX,g.co
+  - DOMAIN-SUFFIX,goo.gl
+  - DOMAIN-SUFFIX,withgoogle.com
+  - DOMAIN-SUFFIX,recaptcha.net
+  - DOMAIN-SUFFIX,android.com
+  - DOMAIN-SUFFIX,chrome.com
+  - DOMAIN-SUFFIX,chromium.org
+  - DOMAIN-SUFFIX,appspot.com
+  - DOMAIN-SUFFIX,firebaseio.com
+  - DOMAIN-SUFFIX,firebaseapp.com
+  - DOMAIN-SUFFIX,crashlytics.com
+  - DOMAIN-SUFFIX,google-analytics.com
+  - DOMAIN-SUFFIX,googletagmanager.com
+  - DOMAIN-SUFFIX,googletagservices.com
+  - DOMAIN-SUFFIX,googlesyndication.com
+  - DOMAIN-SUFFIX,googleadservices.com
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,app-measurement.com
+  - DOMAIN-SUFFIX,blogger.com
+  - DOMAIN-SUFFIX,blogspot.com
+  - DOMAIN-SUFFIX,web.dev
+  - DOMAIN-KEYWORD,google
+  - DOMAIN-KEYWORD,gmail
+  
   - IP-ASN,6432,no-resolve
   - IP-ASN,55023,no-resolve
   - IP-ASN,45566,no-resolve
