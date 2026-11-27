@@ -156,6 +156,65 @@ payload:
   - DOMAIN-SUFFIX,registry.google
   - DOMAIN-SUFFIX,thinkwithgoogle.com
 
+  - DOMAIN,daily-cloudcode-pa.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN-SUFFIX,antigravity.google
+ - DOMAIN,antigravity-unleash.goog
+ - DOMAIN-SUFFIX,deepmind.com
+- DOMAIN-SUFFIX,google.dev
+- DOMAIN-SUFFIX,goog
+
+# 2. 最容易漏走 DIRECT 的 .cn 与安全浏览域（放 CN 规则前！）
+- DOMAIN,safebrowsing.googleapis.com,Auto-Google
+- DOMAIN-SUFFIX,services.googleapis.cn,Auto-Google
+- DOMAIN-SUFFIX,googleapis.cn,Auto-Google
+- DOMAIN-SUFFIX,gstatic.cn,Auto-Google
+- DOMAIN-SUFFIX,google.cn,Auto-Google
+- DOMAIN-SUFFIX,google.com.hk,Auto-Google
+
+# 3. Google 核心服务 / 账号 / Gmail / 地图 / API
+- DOMAIN-SUFFIX,google.com,Auto-Google
+- DOMAIN-SUFFIX,google,Auto-Google
+- DOMAIN-SUFFIX,googleapis.com,Auto-Google
+- DOMAIN-SUFFIX,gstatic.com,Auto-Google
+- DOMAIN-SUFFIX,googleusercontent.com,Auto-Google
+- DOMAIN-SUFFIX,gmail.com,Auto-Google
+- DOMAIN-SUFFIX,googlemail.com,Auto-Google
+- DOMAIN-SUFFIX,youtube.com,Auto-Google
+- DOMAIN-SUFFIX,youtu.be,Auto-Google
+- DOMAIN-SUFFIX,ytimg.com,Auto-Google
+- DOMAIN-SUFFIX,ggpht.com,Auto-Google
+- DOMAIN-SUFFIX,googlevideo.com,Auto-Google
+
+# 4. 配套基础设施 / 验证 / 下载 / 统计 / Android / Chrome
+- DOMAIN-SUFFIX,gvt1.com,Auto-Google
+- DOMAIN-SUFFIX,gvt2.com,Auto-Google
+- DOMAIN-SUFFIX,gvt3.com,Auto-Google
+- DOMAIN-SUFFIX,1e100.net,Auto-Google
+- DOMAIN-SUFFIX,g.co,Auto-Google
+- DOMAIN-SUFFIX,goo.gl,Auto-Google
+- DOMAIN-SUFFIX,withgoogle.com,Auto-Google
+- DOMAIN-SUFFIX,recaptcha.net,Auto-Google
+- DOMAIN-SUFFIX,android.com,Auto-Google
+- DOMAIN-SUFFIX,chrome.com,Auto-Google
+- DOMAIN-SUFFIX,chromium.org,Auto-Google
+- DOMAIN-SUFFIX,appspot.com,Auto-Google
+- DOMAIN-SUFFIX,firebaseio.com,Auto-Google
+- DOMAIN-SUFFIX,firebaseapp.com,Auto-Google
+- DOMAIN-SUFFIX,crashlytics.com,Auto-Google
+- DOMAIN-SUFFIX,google-analytics.com,Auto-Google
+- DOMAIN-SUFFIX,googletagmanager.com,Auto-Google
+- DOMAIN-SUFFIX,googletagservices.com,Auto-Google
+- DOMAIN-SUFFIX,googlesyndication.com,Auto-Google
+- DOMAIN-SUFFIX,googleadservices.com,Auto-Google
+- DOMAIN-SUFFIX,doubleclick.net,Auto-Google
+- DOMAIN-SUFFIX,app-measurement.com,Auto-Google
+- DOMAIN-SUFFIX,blogger.com,Auto-Google
+- DOMAIN-SUFFIX,blogspot.com,Auto-Google
+- DOMAIN-SUFFIX,web.dev,Auto-Google
+- DOMAIN-KEYWORD,google,Auto-Google
+- DOMAIN-KEYWORD,gmail,Auto-Google
+
   - IP-ASN,6432,no-resolve
   - IP-ASN,55023,no-resolve
   - IP-ASN,45566,no-resolve
