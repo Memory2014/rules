@@ -1,6 +1,5 @@
-
 payload:
-  # TENCENT
+  # TENCENT
 - IP-ASN,45090,DIRECT,no-resolve   
 - IP-ASN,132203,DIRECT,no-resolve   
 - IP-ASN,137876,DIRECT,no-resolve   

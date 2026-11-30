@@ -1,7 +1,3 @@
-
-
-
-
 payload: 
   - DOMAIN-KEYWORD,speedtest
   - DOMAIN-SUFFIX,ooklaserver.net
@@ -60,7 +56,7 @@ payload:
   - DOMAIN-SUFFIX,windstream.net
   - DOMAIN-SUFFIX,speedtest.frontier.com
   - DOMAIN-SUFFIX,speedtest.cainternet.net
-  speedtest.sbcglobal.net
+  - DOMAIN-SUFFIX,speedtest.sbcglobal.net
   
   #HK
   - DOMAIN,hk-hkg12.speed.misaka.one

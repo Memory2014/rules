@@ -1,8 +1,4 @@
-
-
-
 payload:
-
   # Disney+
   - DOMAIN-SUFFIX,disney.com
   - DOMAIN-SUFFIX,disneyplus.com
@@ -18,16 +14,16 @@ payload:
   - DOMAIN-SUFFIX,dtci.technology
   - DOMAIN-SUFFIX,disney.co.jp
 
-  # CDN 
+  # CDN
   - DOMAIN-SUFFIX,bamgrid.com
   - DOMAIN-SUFFIX,bam.nr-data.net
   - DOMAIN-SUFFIX,disney-content.net
   - DOMAIN-SUFFIX,disney-studio.net
 
-  # 
+  # 
   - DOMAIN-SUFFIX,disneyid.com
 
-  # Disney+ components
+  # Disney+ components
   - DOMAIN-SUFFIX,disney.my.sentry.io
   - DOMAIN-SUFFIX,disney-portal.my.onetrust.com
   - DOMAIN-SUFFIX,mobile-data.onetrust.io
@@ -42,7 +38,7 @@ payload:
   - DOMAIN-SUFFIX,dilcdn.com
   - DOMAIN-SUFFIX,dlp-media.com
 
-  # Disney+ AD
+  # Disney+ AD
   - DOMAIN-SUFFIX,adobedtm.com
   - DOMAIN-SUFFIX,d9.flashtalking.com
   - DOMAIN-SUFFIX,disneyplus.bn5x.net
