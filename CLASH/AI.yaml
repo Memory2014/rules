@@ -1,6 +1,4 @@
-
 payload:
-
   #Google Gemini
   - DOMAIN,ai.google.dev
   - DOMAIN,gemini.google.com
