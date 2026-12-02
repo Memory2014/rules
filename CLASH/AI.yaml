@@ -40,7 +40,7 @@ payload:
   - DOMAIN-SUFFIX,host.livekit.cloud
   - DOMAIN-SUFFIX,turn.livekit.cloud
   #Auth
-  - DOMAIN-SUFFIX,auth0.com
+  - DOMAIN-SUFFIX,auth0.com
   - DOMAIN-SUFFIX,auth0.openai.com
   - DOMAIN-SUFFIX,cdn.auth0.com
   #Pay
