@@ -85,7 +85,7 @@ payload:
   - DOMAIN,api.individual.githubcopilot.com
   - DOMAIN,copilot-proxy.githubusercontent.com
   - DOMAIN,api.github.com
-  - DOMAIN-KEYWORD,copilot
+  #- DOMAIN-KEYWORD,copilot
   - DOMAIN-KEYWORD,developerprofiles
   
   #Codeium 
