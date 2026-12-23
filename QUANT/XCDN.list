@@ -1,74 +1,74 @@
 
-host-suffix,bsccdn.net
-host-suffix,bsclink.cn
-host-suffix,bsgslb.cn
-host-suffix,ietheivaicai.com
-host-suffix,onethingpcs.com
-host-suffix,yfcloud.com
-host-suffix,kspcdn.com
+host-suffix,bsccdn.net,reject
+host-suffix,bsclink.cn,reject
+host-suffix,bsgslb.cn,reject
+host-suffix,ietheivaicai.com,reject
+host-suffix,onethingpcs.com,reject
+host-suffix,yfcloud.com,reject
+host-suffix,kspcdn.com,reject
 
 
-host-suffix,gjfzpt.cn
-host-suffix,jomodns.cn
-host-suffix,kuiniuca.com
-host-suffix,pkoplink.com
-host-suffix,saxysec.com
-host-suffix,szbdyd.com
-host-suffix,uhabo.com
-host-suffix,xycdn.com
-host-suffix,nexusedgeio.com
-host-suffix,ahdohpiechei.com
-host-suffix,qrstuvwxyzab.com
-host-suffix,ndcpp.com
-host-suffix,bvmlt.top
+host-suffix,gjfzpt.cn,reject
+host-suffix,jomodns.cn,reject
+host-suffix,kuiniuca.com,reject
+host-suffix,pkoplink.com,reject
+host-suffix,saxysec.com,reject
+host-suffix,szbdyd.com,reject
+host-suffix,uhabo.com,reject
+host-suffix,xycdn.com,reject
+host-suffix,nexusedgeio.com,reject
+host-suffix,ahdohpiechei.com,reject
+host-suffix,qrstuvwxyzab.com,reject
+host-suffix,ndcpp.com,reject
+host-suffix,bvmlt.top,reject
 
   # 视频
-host-suffix,mcdn.bilivideo.cn
-host-suffix,mcdn.bilivideo.com
-host-suffix,onethingpcs.com
-host-suffix,pcdn.xmcdn.com
-host-suffix,tpa-hcdn.iqiyi.com
-host-suffix,data-qvs.iqiyi.com
+host-suffix,mcdn.bilivideo.cn,reject
+host-suffix,mcdn.bilivideo.com,reject
+host-suffix,onethingpcs.com,reject
+host-suffix,pcdn.xmcdn.com,reject
+host-suffix,tpa-hcdn.iqiyi.com,reject
+host-suffix,data-qvs.iqiyi.com,reject
 
-host-suffix,kg.qq.com
-host-suffix,dun.163.com
-host-suffix,p2ptun.qq.com
+host-suffix,kg.qq.com,reject
+host-suffix,dun.163.com,reject
+host-suffix,p2ptun.qq.com,reject
 
-host-suffix,acs.youku.com
-host-suffix,pcdn.livelive.cn
-host-suffix,pcdn.volcvideo.com
+host-suffix,acs.youku.com,reject
+host-suffix,pcdn.livelive.cn,reject
+host-suffix,pcdn.volcvideo.com,reject
 
-host-suffix,d.pcs.baidu.com
-host-suffix,p.bokecc.com
-host-suffix,p2p.baidupcs.com
+host-suffix,d.pcs.baidu.com,reject
+host-suffix,p.bokecc.com,reject
+host-suffix,p2p.baidupcs.com,reject
 
-host-suffix,p.tencentmusic.com
-host-suffix,vlivep2p.tc.qq.com
+host-suffix,p.tencentmusic.com,reject
+host-suffix,vlivep2p.tc.qq.com,reject
 
-host-suffix,p2p.huya.com
-host-suffix,p2p.qq.com
-host-suffix,p2ptun.qq.com
-host-suffix,p2pupdate.gamedl.qq.com
-host-suffix,p2pupgrade.gamedl.qq.com
+host-suffix,p2p.huya.com,reject
+host-suffix,p2p.qq.com,reject
+host-suffix,p2ptun.qq.com,reject
+host-suffix,p2pupdate.gamedl.qq.com,reject
+host-suffix,p2pupgrade.gamedl.qq.com,reject
 
-host-suffix,pcdn.yximgs.com
-host-suffix,stun.hitv.com
-host-suffix,pcdn.mgtv.com
-host-suffix,pcdn.yximgs.com
-host-suffix,pcdn.ksyun.com
-host-suffix,pcdn.cloud.xunlei.com
-host-suffix,pcdn.xmcdn.com
-host-suffix,p2p.wasu.cn
-host-suffix,pcdn.wasu.cn
-host-suffix,p2p.cctv.cn
+host-suffix,pcdn.yximgs.com,reject
+host-suffix,stun.hitv.com,reject
+host-suffix,pcdn.mgtv.com,reject
+host-suffix,pcdn.yximgs.com,reject
+host-suffix,pcdn.ksyun.com,reject
+host-suffix,pcdn.cloud.xunlei.com,reject
+host-suffix,pcdn.xmcdn.com,reject
+host-suffix,p2p.wasu.cn,reject
+host-suffix,pcdn.wasu.cn,reject
+host-suffix,p2p.cctv.cn,reject
 
-host-suffix,stun.douyucdn.cn
-host-suffix,stun1.douyucdn.cn
-host-suffix,dyp2p-ali.douyucdn.cn
-host-suffix,dyp2p-hw.douyucdn.cn
-host-suffix,p2pchunk-table.douyucdn.cn
-host-suffix,p2pchunk-ws.douyucdn.cn
-host-suffix,p2perrorlog.douyucdn.cn
-host-suffix,p2plive-ali.douyucdn.cn
-host-suffix,p2plive-ws.douyucdn.cn
-host-suffix,p2plog.douyucdn.cn
+host-suffix,stun.douyucdn.cn,reject
+host-suffix,stun1.douyucdn.cn,reject
+host-suffix,dyp2p-ali.douyucdn.cn,reject
+host-suffix,dyp2p-hw.douyucdn.cn,reject
+host-suffix,p2pchunk-table.douyucdn.cn,reject
+host-suffix,p2pchunk-ws.douyucdn.cn,reject
+host-suffix,p2perrorlog.douyucdn.cn,reject
+host-suffix,p2plive-ali.douyucdn.cn,reject
+host-suffix,p2plive-ws.douyucdn.cn,reject
+host-suffix,p2plog.douyucdn.cn,reject
