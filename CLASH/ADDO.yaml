@@ -2,6 +2,10 @@
 
 ##behavior: "domain"
 payload:
+  - '+.qrstuvwxyzab.com'
+  - '+.wmzfylgdsz.com'
+  - '+.jspcdn.cn'
+
   - '+.mmstat.com'
   - '+.vungle.com'
   - '+.doubleclick.net'

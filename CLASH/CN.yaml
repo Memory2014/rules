@@ -59,7 +59,7 @@ payload:
   - '+.pinduoduo.com'
   - '+.pkoplink.com'
   - '+.ahdohpiechei.com'
-
+  - '+.douyinliving.com'
   - '+.feishu.cn'
   - '+.feishucdn.com'
   - '+.larksuite.com'
@@ -78,6 +78,9 @@ payload:
   - '+.fqnovelpic.com'
   - '+.vegslb.com'
   - '+.ydycdn.com'
+  - '+.jspcdn.com'
+  - '+.bdcgslb.com'
+
 
   # >> 百度
   - '+.baidu.com'
@@ -567,3 +570,4 @@ payload:
 
 # >> 兜底规则
   - '+.gov.cn'
+  - '+.cn'

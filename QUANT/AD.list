@@ -1,6 +1,11 @@
 ## 广告域名列表
 
 
+host-suffix,qrstuvwxyzab.com,reject
+host-suffix,wmzfylgdsz.com,reject
+host-suffix,jspcdn.cn,reject
+
+
 host-suffix,irisdt.cn,reject
 host-suffix,deepinstall.com,reject
 

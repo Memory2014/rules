@@ -1,0 +1,74 @@
+payload:
+  - DOMAIN-SUFFIX,bsccdn.net
+  - DOMAIN-SUFFIX,bsclink.cn
+  - DOMAIN-SUFFIX,bsgslb.cn
+  - DOMAIN-SUFFIX,ietheivaicai.com
+  - DOMAIN-SUFFIX,onethingpcs.com
+  - DOMAIN-SUFFIX,yfcloud.com
+  - DOMAIN-SUFFIX,kspcdn.com
+
+
+  - DOMAIN-SUFFIX,gjfzpt.cn
+  - DOMAIN-SUFFIX,jomodns.cn
+  - DOMAIN-SUFFIX,kuiniuca.com
+  - DOMAIN-SUFFIX,pkoplink.com
+  - DOMAIN-SUFFIX,saxysec.com
+  - DOMAIN-SUFFIX,szbdyd.com
+  - DOMAIN-SUFFIX,uhabo.com
+  - DOMAIN-SUFFIX,xycdn.com
+  - DOMAIN-SUFFIX,nexusedgeio.com
+  - DOMAIN-SUFFIX,ahdohpiechei.com
+  - DOMAIN-SUFFIX,qrstuvwxyzab.com
+  - DOMAIN-SUFFIX,ndcpp.com
+  - DOMAIN-SUFFIX,bvmlt.top
+
+  # 视频
+  - DOMAIN-SUFFIX,mcdn.bilivideo.cn
+  - DOMAIN-SUFFIX,mcdn.bilivideo.com
+  - DOMAIN-SUFFIX,onethingpcs.com
+  - DOMAIN-SUFFIX,pcdn.xmcdn.com
+  - DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com
+  - DOMAIN-SUFFIX,data-qvs.iqiyi.com
+
+  - DOMAIN-SUFFIX,kg.qq.com
+  - DOMAIN-SUFFIX,dun.163.com
+  - DOMAIN-SUFFIX,p2ptun.qq.com
+
+  - DOMAIN-SUFFIX,acs.youku.com
+  - DOMAIN-SUFFIX,pcdn.livelive.cn
+  - DOMAIN-SUFFIX,pcdn.volcvideo.com
+
+  - DOMAIN-SUFFIX,d.pcs.baidu.com
+  - DOMAIN-SUFFIX,p.bokecc.com
+  - DOMAIN-SUFFIX,p2p.baidupcs.com
+
+  - DOMAIN,p.tencentmusic.com
+  - DOMAIN,vlivep2p.tc.qq.com
+
+  - DOMAIN,p2p.huya.com
+  - DOMAIN,p2p.qq.com
+  - DOMAIN,p2ptun.qq.com
+  - DOMAIN,p2pupdate.gamedl.qq.com
+  - DOMAIN,p2pupgrade.gamedl.qq.com
+
+  - DOMAIN,pcdn.yximgs.com
+  - DOMAIN,stun.hitv.com
+  - DOMAIN,pcdn.mgtv.com
+  - DOMAIN,pcdn.yximgs.com
+  - DOMAIN,pcdn.ksyun.com
+  - DOMAIN,pcdn.cloud.xunlei.com
+  - DOMAIN,pcdn.xmcdn.com
+  - DOMAIN,p2p.wasu.cn
+  - DOMAIN,pcdn.wasu.cn
+  - DOMAIN,p2p.cctv.cn
+
+  - DOMAIN,stun.douyucdn.cn
+  - DOMAIN,stun1.douyucdn.cn
+  - DOMAIN,dyp2p-ali.douyucdn.cn
+  - DOMAIN,dyp2p-hw.douyucdn.cn
+  - DOMAIN,p2pchunk-table.douyucdn.cn
+  - DOMAIN,p2pchunk-ws.douyucdn.cn
+  - DOMAIN,p2perrorlog.douyucdn.cn
+  - DOMAIN,p2plive-ali.douyucdn.cn
+  - DOMAIN,p2plive-ws.douyucdn.cn
+  - DOMAIN,p2plog.douyucdn.cn
